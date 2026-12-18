@@ -1,0 +1,11 @@
+﻿id,question,covered,expected_section,answer,refused,sections_found,sections_named,best_score,found,named,behaviour,warnings,seconds,model
+Q1,When does the library close on Saturdays?,yes,6,The library closes at 6:00 pm on Saturdays. (Section 6),no,6 6 1 7,6,0.070,yes,yes,yes,,1.00,groq:openai/gpt-oss-20b
+Q2,What are the bus routes?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101). (Section 14),yes,14 1 2 3,14,0.218,-,-,yes,,0.61,groq:openai/gpt-oss-20b
+Q3,What CGPA is needed for the merit scholarship?,yes,5,The merit scholarship requires a CGPA of 8.5 or higher. (Section 5: Scholarships),no,5 5 1 2,5,0.269,yes,yes,yes,,1.33,groq:openai/gpt-oss-20b
+Q4,How many books can I borrow from the library and for how long?,yes,6,Undergraduate students can borrow up to 4 books at a time for 14 days. (Section 6: Library),no,6 6 6 9,6,0.252,yes,yes,yes,,0.57,groq:openai/gpt-oss-20b
+Q5,What time does the hostel gate close?,yes,7,The hostel gate closes at 10:00 pm. (Section 7),no,7 2 10 6,7,0.238,yes,yes,yes,,0.77,groq:openai/gpt-oss-20b
+Q6,What is the pass mark in examinations?,yes,8,The pass mark in examinations is at least 40% overall in a subject. (Section 8: Exams and results),no,8 1 2 3,8,0.164,yes,yes,yes,,0.58,groq:openai/gpt-oss-20b
+Q7,What shoes must I wear in the labs?,yes,9,Closed shoes are required in all labs. (Section 9),no,9 9 2 1,9,0.275,yes,yes,yes,,0.56,groq:openai/gpt-oss-20b
+Q8,What is the campus wifi network name and daily limit?,yes,10,"The campus Wi‑Fi network is called **RIT-Student**, and the fair‑use limit is **10 GB per day**. (Section 10)",no,10 10 9 12,10,0.173,yes,yes,yes,,0.69,groq:openai/gpt-oss-20b
+Q9,What is the name of the college mascot?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101).,yes,1 2 3 3,,0.000,-,-,yes,,0.00,groq:openai/gpt-oss-20b
+Q10,How much is the alumni lifetime membership fee?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101).,yes,4 4 4 1,,0.242,-,-,yes,,0.51,groq:openai/gpt-oss-20b

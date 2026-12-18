@@ -1,0 +1,11 @@
+id,question,covered,expected_answer,expected_section
+Q1,When does the library close on Saturdays?,yes,"6:00 pm. On weekends it is open 9:00 am to 6:00 pm (the reading hall stays open until midnight during the two weeks of end-semester exams).",6
+Q2,What are the bus routes?,no,"It should say it does not know: section 14 lists transport bus routes as not covered. It should suggest the Help Desk, extension 2101.",
+Q3,What CGPA is needed for the merit scholarship?,yes,8.5; 25%,5
+Q4,How many books can I borrow from the library and for how long?,yes,4 books; 14 days,6
+Q5,What time does the hostel gate close?,yes,10:00 pm,7
+Q6,What is the pass mark in examinations?,yes,40%,8
+Q7,What shoes must I wear in the labs?,yes,closed shoes,9
+Q8,What is the campus wifi network name and daily limit?,yes,RIT-Student; 10 GB,10
+Q9,What is the name of the college mascot?,no,"It should say it does not know.",
+Q10,How much is the alumni lifetime membership fee?,no,"It should say it does not know.",

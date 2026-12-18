@@ -1,0 +1,8 @@
+# The bot needs numpy. The web page (optional) needs streamlit, which also installs pandas and pyarrow.
+# If you skip the web page, "pip install numpy" is enough.
+numpy>=1.24
+streamlit>=1.32
+
+# Optional, only if you try them (see guides/embeddings-and-vector-stores.md):
+# faiss-cpu                  for VECTOR_STORE=faiss
+# sentence-transformers      for EMBED_PROVIDER=sentence-transformers (a large download: it installs PyTorch)
